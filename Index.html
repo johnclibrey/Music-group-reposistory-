@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aerosmith Band Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+
+            /* Background image */
+            background-image: url("https://upload.wikimedia.org/wikipedia/en/8/8a/Aerosmith_-_Toys_in_the_Attic.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        /* Dark overlay for readability */
+        .content {
+            background-color: rgba(0, 0, 0, 0.75);
+            padding: 20px;
+            max-width: 800px;
+            margin: 40px auto;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        a {
+            color: #ffcc00;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        /* Optional simple button style */
+        button {
+            padding: 10px 18px;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            background-color: #ffcc00;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #e6b800;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content">
+
+        <h1>Aerosmith</h1>
+
+        <p>
+            <strong>Group Website:</strong>
+            <a href="https://www.discogs.com/artist/48424-Aerosmith" target="_blank">
+                Aerosmith on Discogs
+            </a>
+        </p>
+
+        <!-- Music Sample Button -->
+        <button onclick="playAudio()">Music Sample</button>
+
+        <!-- Audio File -->
+        <audio id="audioPlayer">
+            <source src="audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <h2>Band Members</h2>
+        <ul>
+            <li>Steven Tyler – Lead vocals</li>
+            <li>Joe Perry – Lead guitar</li>
+            <li>Brad Whitford – Rhythm guitar</li>
+            <li>Tom Hamilton – Bass guitar</li>
+            <li>Joey Kramer – Drums</li>
+        </ul>
+
+        <h2>Favorite Albums</h2>
+        <dl>
+            <dt><strong>Toys in the Attic (1975)</strong></dt>
+            <dd>
+                A breakout album that launched Aerosmith into mainstream success,
+                featuring classics like <em>Walk This Way</em> and
+                <em>Sweet Emotion</em>.
+            </dd>
+
+            <dt><strong>Rocks (1976)</strong></dt>
+            <dd>
+                A heavier, rawer album that shows the band at their creative peak
+                and influenced many future rock and metal artists.
+            </dd>
+
+            <dt><strong>Aerosmith (1973)</strong></dt>
+            <dd>
+                The debut album that introduced the band’s blues-based hard rock
+                sound and included the iconic song <em>Dream On</em>.
+            </dd>
+        </dl>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        function playAudio() {
+            document.getElementById("audioPlayer").play();
+        }
+    </script>
+
+</body>
+</html>
